@@ -62,5 +62,5 @@ python main.py
 3. The script will display a histogram of the return distribution and print the calibrated λ to the console:
 
 ```text
-Optimal lambda: 0.94123456789
+Optimal lambda: 0.9792850717610502
 ```
