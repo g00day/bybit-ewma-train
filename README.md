@@ -16,10 +16,10 @@ The project fetches historical candlestick data (klines) from the **Bybit public
 
 The variance at time step t is computed recursively (moving from older to newer observations, as the fetched series is ordered from newest to oldest):
 
-\[\sigma_t^2 = \lambda \sigma_{t+1}^2 + (1 - \lambda) r_{t+1}^2\]
+![ewma](ewma.png)
 
 where:
-* \(\sigma_t^2\) is the variance estimate at step t;
+* \(\Var_t^2\) is the variance estimate at step t;
 * \(r_{t+1}\) is the logarithmic return;
 * λ is the decay factor;
 * σ₀² (`zero_variance`) is the initial variance computed over the `burn_in_period`.
