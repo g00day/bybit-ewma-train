@@ -40,7 +40,7 @@ The optimal λ is found by maximizing the log-likelihood function under a normal
 Python 3.8+ and the following core packages are required:
 
 ```bash
-pip install numpy scipy matplotlib
+pip install numpy scipy matplotlib requests
 ```
 *(Ensure any additional HTTP/API dependencies required by `datafetchers`, such as `requests` or `pybit`, are also installed.)*
 
